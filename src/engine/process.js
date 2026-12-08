@@ -1,0 +1,2 @@
+import {clamp} from './math.js';
+export class Process{constructor(duration=16){this.duration=duration;this.state='idle';this.p=0}start(){if(this.state==='complete')this.p=0;this.state='running'}pause(){if(this.state==='running')this.state='paused';else if(this.state==='paused')this.start()}reset(){this.state='idle';this.p=0}skip(){this.state='complete';this.p=1}seek(p){this.p=clamp(p);this.state=this.p===1?'complete':'paused'}tick(dt){if(this.state==='running'){this.p=clamp(this.p+dt/this.duration);if(this.p===1)this.state='complete'}return this.p}}

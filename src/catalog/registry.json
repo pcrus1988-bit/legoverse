@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "hub",
+    "name": "BRICKVERSE",
+    "region": "Hub",
+    "description": "Ένα τουβλάκι. Άπειροι κόσμοι.",
+    "steps": [
+      "Συναρμολόγηση σταθμού",
+      "Σύνδεση δικτύου",
+      "Εκκίνηση μεταφορών",
+      "Άνοιγμα πυλών"
+    ],
+    "hotspots": [
+      "Κεντρικός σταθμός",
+      "Έξι περιοχές",
+      "Ταξίδι στους κόσμους"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/lego-el/"
+  },
+  {
+    "slug": "duplo",
+    "name": "DUPLO",
+    "region": "Creative",
+    "description": "Μεγάλα τουβλάκια, μικρές ανακαλύψεις.",
+    "steps": [
+      "Επιλογή χρωμάτων",
+      "Ταξινόμηση",
+      "Συναρμολόγηση",
+      "Παιχνίδι στο πάρκο"
+    ],
+    "hotspots": [
+      "Πρώτες κατασκευές",
+      "Χρώματα",
+      "Ελεύθερο παιχνίδι"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+DUPLO"
+  },
+  {
+    "slug": "creator-3-in-1",
+    "name": "Creator 3-in-1",
+    "region": "Creative",
+    "description": "Ένα εργαστήριο, περισσότερες δυνατότητες.",
+    "steps": [
+      "Επιθεώρηση μοντέλου",
+      "Αποσυναρμολόγηση",
+      "Αλλαγή διάταξης",
+      "Νέα κατασκευή"
+    ],
+    "hotspots": [
+      "Εναλλακτικές κατασκευές",
+      "Εργαστήριο",
+      "Δημιουργικές ιδέες"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Creator+3-in-1"
+  },
+  {
+    "slug": "classic",
+    "name": "Classic",
+    "region": "Creative",
+    "description": "Το στούντιο της ελεύθερης δημιουργίας.",
+    "steps": [
+      "Παλέτα",
+      "Ταξινόμηση",
+      "Κούμπωμα",
+      "Έκθεση γλυπτού"
+    ],
+    "hotspots": [
+      "Παλέτες",
+      "Ελεύθερο χτίσιμο",
+      "Ιδέες"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Classic"
+  },
+  {
+    "slug": "botanicals",
+    "name": "Botanicals",
+    "region": "Creative",
+    "description": "Ένα ήσυχο θερμοκήπιο δημιουργίας.",
+    "steps": [
+      "Επιλογή φυτού",
+      "Σύνδεση στελεχών",
+      "Άνοιγμα πετάλων",
+      "Σύνθεση ανθοδέσμης"
+    ],
+    "hotspots": [
+      "Άνθη",
+      "Διακόσμηση",
+      "Δώρα"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Botanicals"
+  },
+  {
+    "slug": "city",
+    "name": "City",
+    "region": "City",
+    "description": "Μια πόλη που κινείται, χτίζει και συνεργάζεται.",
+    "steps": [
+      "Κλήση υπηρεσίας",
+      "Άνοιγμα διαδρομής",
+      "Άφιξη οχήματος",
+      "Ολοκλήρωση αποστολής"
+    ],
+    "hotspots": [
+      "Μεταφορές",
+      "Κτίρια",
+      "Υπηρεσίες πόλης"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+City"
+  },
+  {
+    "slug": "friends",
+    "name": "Friends",
+    "region": "City",
+    "description": "Μια γειτονιά έτοιμη για γιορτή.",
+    "steps": [
+      "Σχεδιασμός γιορτής",
+      "Παράδοση υλικών",
+      "Στήσιμο περιπτέρων",
+      "Φωτισμός πλατείας"
+    ],
+    "hotspots": [
+      "Καθημερινές ιστορίες",
+      "Ζώα",
+      "Παρέα"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Friends"
+  },
+  {
+    "slug": "speed-champions",
+    "name": "Speed Champions",
+    "region": "Engineering",
+    "description": "Από το συνεργείο μέχρι τη γραμμή τερματισμού.",
+    "steps": [
+      "Προετοιμασία",
+      "Στήσιμο οχήματος",
+      "Pit stop",
+      "Γύρος πίστας"
+    ],
+    "hotspots": [
+      "Αγωνιστικά οχήματα",
+      "Μηχανοκίνητος αθλητισμός",
+      "Κατασκευές"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Speed+Champions"
+  },
+  {
+    "slug": "technic",
+    "name": "Technic",
+    "region": "Engineering",
+    "description": "Η κίνηση μεταδίδεται από μηχανισμό σε μηχανισμό.",
+    "steps": [
+      "Σύνδεση άξονα",
+      "Εμπλοκή γραναζιών",
+      "Μετάδοση κίνησης",
+      "Ανύψωση φορτίου"
+    ],
+    "hotspots": [
+      "Μηχανισμοί",
+      "Μηχανήματα",
+      "Προκλήσεις μηχανικής"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Technic"
+  },
+  {
+    "slug": "ninjago",
+    "name": "NINJAGO",
+    "region": "Adventure",
+    "description": "Μια ορεινή διαδρομή με κινούμενες δοκιμασίες.",
+    "steps": [
+      "Σύνδεση πλατφορμών",
+      "Ενεργοποίηση εμποδίων",
+      "Διάσχιση",
+      "Άνοιγμα πύλης"
+    ],
+    "hotspots": [
+      "Περιπέτεια",
+      "Κατασκευές δράσης",
+      "Ορεινές διαδρομές"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+NINJAGO"
+  },
+  {
+    "slug": "marvel",
+    "name": "Marvel",
+    "region": "Adventure",
+    "description": "Αποκατάσταση ενέργειας σε μια φουτουριστική πόλη.",
+    "steps": [
+      "Εντοπισμός βλάβης",
+      "Αποστολή μονάδας",
+      "Σύνδεση κόμβων",
+      "Επαναφορά δικτύου"
+    ],
+    "hotspots": [
+      "Ηρωικές ιστορίες",
+      "Οχήματα",
+      "Πόλη"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Marvel"
+  },
+  {
+    "slug": "hidden-side",
+    "name": "Hidden Side",
+    "region": "Adventure",
+    "description": "Ένα εργαστήριο μυστηρίου στο σούρουπο.",
+    "steps": [
+      "Εξερεύνηση",
+      "Ενεργοποίηση ανιχνευτή",
+      "Αποκάλυψη μηχανισμού",
+      "Επαναφορά"
+    ],
+    "hotspots": [
+      "Μυστήριο",
+      "Εργαστήριο",
+      "Αρχειακή συλλογή"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Hidden+Side"
+  },
+  {
+    "slug": "dc",
+    "name": "DC",
+    "region": "Adventure",
+    "description": "Νυχτερινή επιχείρηση στην πόλη.",
+    "steps": [
+      "Σήμα πόλης",
+      "Προετοιμασία οχήματος",
+      "Διαδρομή",
+      "Ασφάλιση πύλης"
+    ],
+    "hotspots": [
+      "Ηρωικές ιστορίες",
+      "Οχήματα",
+      "Αστικό τοπίο"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+DC"
+  },
+  {
+    "slug": "jurassic-world",
+    "name": "Jurassic World",
+    "region": "Adventure",
+    "description": "Αποστολή στο πεδίο της προϊστορίας.",
+    "steps": [
+      "Προετοιμασία βάσης",
+      "Αποστολή rover",
+      "Ανασκαφή",
+      "Συναρμολόγηση απολιθώματος"
+    ],
+    "hotspots": [
+      "Δεινόσαυροι",
+      "Εξερεύνηση",
+      "Έρευνα"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Jurassic+World"
+  },
+  {
+    "slug": "star-wars",
+    "name": "Star Wars",
+    "region": "Adventure",
+    "description": "Διαστημικό λιμάνι σε έναν μακρινό ορίζοντα.",
+    "steps": [
+      "Σύνδεση μονάδων",
+      "Έλεγχος συστημάτων",
+      "Άνοιγμα υπόστεγου",
+      "Εκτόξευση"
+    ],
+    "hotspots": [
+      "Διαστημόπλοια",
+      "Εξερεύνηση",
+      "Κατασκευές έκθεσης"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Star+Wars"
+  },
+  {
+    "slug": "super-heroes",
+    "name": "Super Heroes",
+    "region": "Adventure",
+    "description": "Μια βάση διάσωσης και συνεργασίας.",
+    "steps": [
+      "Επιλογή εξοπλισμού",
+      "Συναρμολόγηση",
+      "Μεταφορά",
+      "Αποκατάσταση πρόσβασης"
+    ],
+    "hotspots": [
+      "Ομάδες",
+      "Εξοπλισμός",
+      "Δράση"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Super+Heroes"
+  },
+  {
+    "slug": "one-piece",
+    "name": "One Piece",
+    "region": "Adventure",
+    "description": "Νησιά, λιμάνια και θαλάσσιες διαδρομές.",
+    "steps": [
+      "Συναρμολόγηση σκάφους",
+      "Φόρτωση",
+      "Πλους",
+      "Προσέγγιση νησιού"
+    ],
+    "hotspots": [
+      "Πλοία",
+      "Θαλάσσιες περιπέτειες",
+      "Εξερεύνηση"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+One+Piece"
+  },
+  {
+    "slug": "disney",
+    "name": "Disney",
+    "region": "Magic",
+    "description": "Ένας κήπος από ιστορίες και φως.",
+    "steps": [
+      "Επιλογή σκηνικού",
+      "Σύνθεση",
+      "Άνοιγμα σκηνής",
+      "Φωτισμένο φινάλε"
+    ],
+    "hotspots": [
+      "Ιστορίες",
+      "Κάστρα",
+      "Δημιουργική σκηνή"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Disney"
+  },
+  {
+    "slug": "harry-potter",
+    "name": "Harry Potter",
+    "region": "Magic",
+    "description": "Ένα ακαδημαϊκό τοπίο γεμάτο κρυφούς μηχανισμούς.",
+    "steps": [
+      "Συστατικά",
+      "Ανάμειξη",
+      "Ενεργοποίηση μοτίβων",
+      "Αποκάλυψη περάσματος"
+    ],
+    "hotspots": [
+      "Μαγεία",
+      "Ακαδημία",
+      "Βιβλιοθήκη"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Harry+Potter"
+  },
+  {
+    "slug": "bluey",
+    "name": "Bluey",
+    "region": "Magic",
+    "description": "Μια αυλή για παιχνίδι με τη φαντασία.",
+    "steps": [
+      "Επιλογή παιχνιδιού",
+      "Στήσιμο αυλής",
+      "Ενεργοποίηση",
+      "Επιστροφή"
+    ],
+    "hotspots": [
+      "Οικογενειακό παιχνίδι",
+      "Καθημερινές ιστορίες",
+      "Πρώτες ιδέες"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Bluey"
+  },
+  {
+    "slug": "gabbys-dollhouse",
+    "name": "Gabby's Dollhouse",
+    "region": "Magic",
+    "description": "Ένα ανοιχτό σπίτι με δωμάτια που μεταμορφώνονται.",
+    "steps": [
+      "Επιλογή δωματίου",
+      "Επιλογή διακόσμησης",
+      "Τοποθέτηση",
+      "Ενεργοποίηση"
+    ],
+    "hotspots": [
+      "Δωμάτια",
+      "Δημιουργικό παιχνίδι",
+      "Διακόσμηση"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Gabby's+Dollhouse"
+  },
+  {
+    "slug": "minecraft",
+    "name": "Minecraft",
+    "region": "Gaming",
+    "description": "Ένα τοπίο από κύβους που χτίζεται βήμα βήμα.",
+    "steps": [
+      "Συλλογή",
+      "Συνδυασμός",
+      "Τοποθέτηση",
+      "Λειτουργική κατασκευή"
+    ],
+    "hotspots": [
+      "Χτίσιμο",
+      "Εξερεύνηση",
+      "Τοπία"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Minecraft"
+  },
+  {
+    "slug": "fortnite",
+    "name": "Fortnite",
+    "region": "Gaming",
+    "description": "Ένα νησί με κατασκευές και διαδρομές.",
+    "steps": [
+      "Συλλογή τμημάτων",
+      "Κατασκευή ράμπας",
+      "Διάσχιση",
+      "Επέκταση παρατηρητηρίου"
+    ],
+    "hotspots": [
+      "Κατασκευές",
+      "Περιπέτεια",
+      "Διαδρομές"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Fortnite"
+  },
+  {
+    "slug": "sonic-the-hedgehog",
+    "name": "Sonic the Hedgehog",
+    "region": "Gaming",
+    "description": "Ένα κινητικό τοπίο από ράμπες και μηχανισμούς.",
+    "steps": [
+      "Σύνδεση πίστας",
+      "Ενεργοποίηση εκκίνησης",
+      "Διαδρομή",
+      "Τερματισμός"
+    ],
+    "hotspots": [
+      "Ταχύτητα",
+      "Παιχνίδι",
+      "Κινητικές κατασκευές"
+    ],
+    "mapping": "UNVERIFIED",
+    "canonical": null,
+    "archive": "UNKNOWN",
+    "fallback": "https://www.markcenter.gr/index.php?dispatch=products.search&search_performed=Y&q=LEGO+Sonic+the+Hedgehog"
+  }
+]

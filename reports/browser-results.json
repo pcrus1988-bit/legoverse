@@ -1,0 +1,98 @@
+[
+  {
+    "route": "hub",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "duplo",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/duplo/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/duplo/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "creator-3-in-1",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/creator-3-in-1/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/creator-3-in-1/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "classic",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/classic/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/classic/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "botanicals",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/botanicals/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/botanicals/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "city",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/city/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/city/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "friends",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/friends/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/friends/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "speed-champions",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/speed-champions/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/speed-champions/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "technic",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/technic/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/technic/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "ninjago",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/ninjago/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/ninjago/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "marvel",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/marvel/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/marvel/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "hidden-side",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/hidden-side/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/hidden-side/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "dc",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/dc/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/dc/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "jurassic-world",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/jurassic-world/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/jurassic-world/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "star-wars",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/star-wars/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/star-wars/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "super-heroes",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/super-heroes/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/super-heroes/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "one-piece",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/one-piece/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/one-piece/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "disney",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/disney/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/disney/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "harry-potter",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/harry-potter/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/harry-potter/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "bluey",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/bluey/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/bluey/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "gabbys-dollhouse",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/gabbys-dollhouse/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/gabbys-dollhouse/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "minecraft",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/minecraft/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/minecraft/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "fortnite",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/fortnite/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/fortnite/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "route": "sonic-the-hedgehog",
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/sonic-the-hedgehog/\nCall log:\n  - navigating to \"http://127.0.0.1:8766/sonic-the-hedgehog/\", waiting until \"domcontentloaded\"\n"
+  }
+]

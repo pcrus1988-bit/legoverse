@@ -1,0 +1,242 @@
+[
+  {
+    "route": "hub",
+    "instances": 208,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "duplo",
+    "instances": 177,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "creator-3-in-1",
+    "instances": 141,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "classic",
+    "instances": 309,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "botanicals",
+    "instances": 235,
+    "ambient_callbacks": 15,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "city",
+    "instances": 192,
+    "ambient_callbacks": 4,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 4,
+    "adjacent_changes": 3,
+    "reset_deterministic": true
+  },
+  {
+    "route": "friends",
+    "instances": 130,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "speed-champions",
+    "instances": 136,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 4,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "technic",
+    "instances": 131,
+    "ambient_callbacks": 12,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "ninjago",
+    "instances": 192,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 4,
+    "adjacent_changes": 3,
+    "reset_deterministic": true
+  },
+  {
+    "route": "marvel",
+    "instances": 131,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "hidden-side",
+    "instances": 117,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 4,
+    "adjacent_changes": 3,
+    "reset_deterministic": true
+  },
+  {
+    "route": "dc",
+    "instances": 208,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "jurassic-world",
+    "instances": 135,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "star-wars",
+    "instances": 120,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "super-heroes",
+    "instances": 133,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "one-piece",
+    "instances": 97,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "disney",
+    "instances": 164,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "harry-potter",
+    "instances": 132,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "bluey",
+    "instances": 115,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 4,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "gabbys-dollhouse",
+    "instances": 154,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "minecraft",
+    "instances": 202,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "fortnite",
+    "instances": 139,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  },
+  {
+    "route": "sonic-the-hedgehog",
+    "instances": 109,
+    "ambient_callbacks": 2,
+    "hotspots": 3,
+    "process_callbacks": 1,
+    "distinct_sampled_poses": 5,
+    "adjacent_changes": 4,
+    "reset_deterministic": true
+  }
+]

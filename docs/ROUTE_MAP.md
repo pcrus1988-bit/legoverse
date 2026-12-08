@@ -1,0 +1,2 @@
+# Route mapping — 2026-12-08
+All 24 preview slugs work as generated local directories. The brand destination `https://www.markcenter.gr/lego-el/` was specified in the brief, but the read-only web request in this session returned inaccessible. All 23 collection links are generated search fallback URLs (not verified live canonical categories). No category IDs, feature variants, product price or inventory assigned. See `src/catalog/registry.json`. Hidden Side archive status remains unknown. Obtain verified category exports before production integration.
