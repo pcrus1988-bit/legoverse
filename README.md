@@ -18,3 +18,6 @@ Python 3 and Node.js 22 (or a recent compatible Node version): `python tools/bui
 
 ## Project safety
 All artwork is procedural and original, not official LEGO sets or licensed brand artwork. Public product/category data and destination mappings are not verified; collection search URLs are marked fallback. No live site changes. Read `integration/cs-cart/INSTALL.md` before attempting staging integration; deployment is not approved.
+
+## Fresh GitHub clone
+The repository stores editable source, not generated WebP posters or dist. After cloning, install Python dependencies `python -m pip install Pillow numpy`, then run `python tools/posters.py`, `python tools/build.py`, and `node tests/worlds.mjs`. The ZIP distribution includes generated assets already.
